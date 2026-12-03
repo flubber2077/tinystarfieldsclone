@@ -1,4 +1,4 @@
-name: 'Post to Bluesky'
+name: 'Post to Bluesky immediately'
 
 on: workflow_dispatch
 
