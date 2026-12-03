@@ -1,5 +1,5 @@
-import { CHAR_LIMIT, LINE_LENGTH_MAX, LINE_AMOUNT_MAX } from './constants';
-import stars from '../data/stars';
+import { CHAR_LIMIT, LINE_LENGTH_MAX, LINE_AMOUNT_MAX } from './constants.ts';
+import stars from '../data/stars.ts';
 
 // function to format string closer to twitter's presentation
 export default function generateField() {

@@ -1,6 +1,6 @@
-import Bot from './lib/bot';
-import generateField from './lib/generateField';
-import { LOCAL } from './lib/constants';
+import Bot from './lib/bot.ts';
+import generateField from './lib/generateField.ts';
+import { LOCAL } from './lib/constants.ts';
 
 const dryRun = LOCAL;
 

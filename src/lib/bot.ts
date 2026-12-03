@@ -1,8 +1,8 @@
-import { bskyAccount, bskyService } from './config';
+import { bskyAccount, bskyService } from './config.ts';
 import type { AtpAgentLoginOpts, AtpAgentOptions, AppBskyFeedPost } from '@atproto/api';
 import { AtpAgent, RichText } from '@atproto/api';
 import dayjs from 'dayjs';
-import localizedFormat from 'dayjs/plugin/localizedFormat';
+import localizedFormat from 'dayjs/plugin/localizedFormat.js';
 
 dayjs.extend(localizedFormat);
 

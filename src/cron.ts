@@ -14,7 +14,7 @@ const dryRun = LOCAL;
 const job = new Cron(
   CRON_SCHEDULE,
   { timezone: dayjs.tz.guess() },
-  async () => await Bot.run(generateField, { dryRun }),
+  () => void Bot.run(generateField, { dryRun }),
 );
 
 const nextPosts = job.nextRuns(20).map((date) => dayjs(date).format('L LT'));
