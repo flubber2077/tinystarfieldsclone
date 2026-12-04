@@ -28,8 +28,8 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@atproto/api": "^0.13.35",
-    "croner": "^9.1.0",
+    "@atproto/api": "^0.33.0",
+    "croner": "^11.0.1",
     "dayjs": "^1.11.23"
   }
 }
