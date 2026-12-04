@@ -1,5 +1,9 @@
 import { bskyAccount, bskyService } from './config.ts';
-import type { AtpAgentLoginOpts, AtpAgentOptions, AppBskyFeedPost } from '@atproto/api';
+import type {
+  AtpAgentLoginOpts,
+  AtpAgentOptions,
+  AppBskyFeedPost,
+} from '@atproto/api';
 import { AtpAgent, RichText } from '@atproto/api';
 import dayjs from 'dayjs';
 import localizedFormat from 'dayjs/plugin/localizedFormat.js';
@@ -10,7 +14,8 @@ interface BotOptions {
   service: string | URL;
   dryRun: boolean;
 }
-type BSkyPost = Partial<AppBskyFeedPost.Record> & Omit<AppBskyFeedPost.Record, 'createdAt'>;
+type BSkyPost = Partial<AppBskyFeedPost.Record> &
+  Omit<AppBskyFeedPost.Record, 'createdAt'>;
 
 export default class Bot {
   private agent;
@@ -38,11 +43,16 @@ export default class Bot {
   private login = (loginOpts: AtpAgentLoginOpts) => this.agent.login(loginOpts);
 
   private post = async (input: string | BSkyPost) => {
-    const post = typeof input === 'string' ? await this.transformStringToPost(input) : input;
+    const post =
+      typeof input === 'string'
+        ? await this.transformStringToPost(input)
+        : input;
     return this.agent.post(post);
   };
 
-  private transformStringToPost = async (textString: string): Promise<BSkyPost> => {
+  private transformStringToPost = async (
+    textString: string,
+  ): Promise<BSkyPost> => {
     const richText = new RichText({ text: textString });
     await richText.detectFacets(this.agent);
     const { text, facets } = richText;

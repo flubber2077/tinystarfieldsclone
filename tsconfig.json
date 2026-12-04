@@ -5,7 +5,7 @@
     "skipLibCheck": true,
     "target": "es2024",
     "allowJs": true,
-		"allowImportingTsExtensions": true,
+    "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
     "moduleDetection": "force",
     "isolatedModules": true,
@@ -16,7 +16,7 @@
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
     "strictNullChecks": true,
-		"erasableSyntaxOnly": true,
+    "erasableSyntaxOnly": true,
 
     /* If NOT transpiling with TypeScript: */
     "module": "preserve",
@@ -24,6 +24,6 @@
 
     /* If your code doesn't run in the DOM: */
     "lib": ["es2025"],
-		"types": ["node"]
+    "types": ["node"]
   }
 }
